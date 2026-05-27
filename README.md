@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Anusha
 
-<!--
-**Anusha891995/Anusha891995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI & Software Developer
 
-Here are some ideas to get you started:
+- 🌱 Learning Generative AI and Machine Learning
+- 💻 Interested in AI Chatbots and Web Development
+- 🚀 Building intelligent applications using Python and Streamlit
+- 📚 Exploring LangChain, Gemini API, and RAG Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+- Python
+- Java
+- HTML
+- CSS
+- JavaScript
+- Streamlit
+- Machine Learning
+- Git & GitHub
+
+---
+
+## 📌 Projects
+
+### CampusAssist AI
+AI-powered RAG chatbot for college assistance using Streamlit and LangChain.
+
+### Image Detection System
+Computer vision project for detecting and analyzing images using AI.
+
+---
+
+## 📫 Connect With Me
+
+GitHub: https://github.com/Anusha891995
